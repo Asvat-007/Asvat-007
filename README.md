@@ -1,34 +1,56 @@
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Asvat V S — Full-stack developer and AI engineer based in Chennai, India">
+  <img src="./assets/skyline.svg" width="100%" alt="Asvat V S — Full-stack developer and AI systems engineer in Chennai, India">
 </p>
 
 <p align="center">
-  <a href="https://github.com/Asvat-007/Portfolio"><strong>Portfolio source</strong></a> &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/asvat-vs/"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
-  <a href="mailto:v.s.asvat007@gmail.com"><strong>Email me</strong></a>
+  <a href="https://github.com/Asvat-007/Portfolio"><strong>Portfolio source</strong></a> &nbsp; ✦ &nbsp;
+  <a href="https://www.linkedin.com/in/asvat-vs/"><strong>LinkedIn</strong></a> &nbsp; ✦ &nbsp;
+  <a href="mailto:v.s.asvat007@gmail.com"><strong>Email</strong></a>
 </p>
 
-I’m a software engineering intern at **L2M Labs** in Chennai. I build features for a college ERP system and fix production issues across React, GraphQL, and Python.
+I’m **Asvat**, a software engineering intern at **L2M Labs** in Chennai. I build features for a college ERP system with React, GraphQL, and Python.
 
-Two questions drive my side projects. How can people use a computer without a mouse or keyboard? And how can they check the reasoning behind an AI answer?
+With **De-Disabled**, people with limited mobility can navigate media and vote using their gaze and facial movements. It won **first place at CUK-CS AITHON 2026**.
 
-## Selected projects
+## Featured projects
 
-<img src="./assets/gaze.svg" width="28" align="middle" alt=""> &nbsp; **De-Disabled** &nbsp; · &nbsp; Hands-free controls
+<p align="center">
+  <a href="#de-disabled"><img src="./assets/focus.svg" width="49%" alt="De-Disabled — hands-free controls"></a>
+  <a href="https://github.com/Asvat-007/Convolve-Disaster-Medical-Assistant"><img src="./assets/search.svg" width="49%" alt="Convolve — document retrieval. Open the GitHub repository."></a>
+</p>
+<p align="center">
+  <a href="#debatelens"><img src="./assets/agents.svg" width="49%" alt="DebateLens — multi-agent reasoning"></a>
+  <a href="#sociallens"><img src="./assets/network.svg" width="49%" alt="SocialLens — product discovery"></a>
+</p>
 
-I built browser controls that let people with limited mobility browse media and vote using their gaze and facial movements. De-Disabled won **first place at CUK-CS AITHON 2026**.
+<details>
+<summary><strong>How these projects work</strong></summary>
 
-<img src="./assets/source.svg" width="28" align="middle" alt=""> &nbsp; **[Convolve](https://github.com/Asvat-007/Convolve-Disaster-Medical-Assistant)** &nbsp; · &nbsp; Document search
+### De-Disabled
 
-Convolve pairs answers with excerpts from medical and disaster response guides. Readers can compare each answer with the original text without leaving the page.
+An LSTM model interprets facial movement over time. The browser translates recognized movements into selections for people with limited mobility.
 
-<img src="./assets/debate.svg" width="28" align="middle" alt=""> &nbsp; **DebateLens** &nbsp; · &nbsp; Multi-agent AI
+### [Convolve](https://github.com/Asvat-007/Convolve-Disaster-Medical-Assistant)
+
+Convolve retrieves passages from medical and disaster response guides with Qdrant. Readers can compare an answer with the original text side by side.
+
+### DebateLens
 
 A moderator guides a debate while a skeptic challenges the arguments. The React interface lets readers follow each exchange as it happens.
 
-<img src="./assets/social.svg" width="28" align="middle" alt=""> &nbsp; **SocialLens** &nbsp; · &nbsp; Product research
+### SocialLens
 
-One search brings together posts about a product across social platforms. Brand filters cut down on unrelated results, and each match links to the original post.
+One search brings together social posts about a product. Brand filters cut down on unrelated results, and each match links to the original post.
+
+</details>
+
+## Tools I use
+
+<img src="./assets/tools.svg" width="100%" alt="React, TypeScript, Next.js, Tailwind CSS, Python, FastAPI, GraphQL, PostgreSQL, Redis, Docker, Git and Linux">
+
+**Web** &nbsp; React · TypeScript · Next.js · Tailwind CSS<br>
+**Backend** &nbsp; Python · FastAPI · GraphQL · PostgreSQL · Redis<br>
+**AI & automation** &nbsp; OpenCV · LangChain · Qdrant · Playwright · Docker
 
 ## Earlier experience
 
@@ -37,12 +59,3 @@ I built an internal web app to replace a manual workflow and automated data coll
 
 **Chennai Institute of Technology** · Homomorphic Encryption Intern · Nov 2023 – Jan 2024<br>
 I built a machine learning model that makes predictions directly on encrypted data.
-
-## Tools I use
-
-| Area | Technologies |
-| --- | --- |
-| Web | TypeScript, React, Next.js, Tailwind CSS, Framer Motion |
-| APIs & data | Python, FastAPI, GraphQL, PostgreSQL, Redis |
-| AI & search | LangChain, OpenCV, scikit-learn, Qdrant |
-| Automation | Playwright, Celery, Docker, Git, Linux |
