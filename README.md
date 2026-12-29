@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/skyline.svg" width="100%" alt="Asvat V S — Full-stack developer and AI systems engineer in Chennai, India">
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/still/skyline.svg"><img src="./assets/skyline.svg" width="100%" alt="Asvat V S — Full-stack developer and AI systems engineer in Chennai, India"></picture>
 </p>
 
 <p align="center">
@@ -15,12 +15,12 @@ With **De-Disabled**, people with limited mobility can navigate media and vote u
 ## Featured projects
 
 <p align="center">
-  <a href="#de-disabled"><img src="./assets/focus.svg" width="49%" alt="De-Disabled — hands-free controls"></a>
-  <a href="https://github.com/Asvat-007/Convolve-Disaster-Medical-Assistant"><img src="./assets/search.svg" width="49%" alt="Convolve — document retrieval. Open the GitHub repository."></a>
+  <a href="#user-content-de-disabled"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/still/focus.svg"><img src="./assets/focus.svg" width="49%" alt="De-Disabled — hands-free controls"></picture></a>
+  <a href="https://github.com/Asvat-007/Convolve-Disaster-Medical-Assistant"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/still/search.svg"><img src="./assets/search.svg" width="49%" alt="Convolve — document retrieval. Open the GitHub repository."></picture></a>
 </p>
 <p align="center">
-  <a href="#debatelens"><img src="./assets/agents.svg" width="49%" alt="DebateLens — multi-agent reasoning"></a>
-  <a href="#sociallens"><img src="./assets/network.svg" width="49%" alt="SocialLens — product discovery"></a>
+  <a href="#user-content-debatelens"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/still/agents.svg"><img src="./assets/agents.svg" width="49%" alt="DebateLens — multi-agent reasoning"></picture></a>
+  <a href="#user-content-sociallens"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/still/network.svg"><img src="./assets/network.svg" width="49%" alt="SocialLens — product discovery"></picture></a>
 </p>
 
 <details>
@@ -46,7 +46,7 @@ One search brings together social posts about a product. Brand filters cut down 
 
 ## Tools I use
 
-<img src="./assets/tools.svg" width="100%" alt="React, TypeScript, Next.js, Tailwind CSS, Python, FastAPI, GraphQL, PostgreSQL, Redis, Docker, Git and Linux">
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/still/tools.svg"><img src="./assets/tools.svg" width="100%" alt="React, TypeScript, Next.js, Tailwind CSS, Python, FastAPI, GraphQL, PostgreSQL, Redis, Docker, Git and Linux"></picture>
 
 **Web** &nbsp; React · TypeScript · Next.js · Tailwind CSS<br>
 **Backend** &nbsp; Python · FastAPI · GraphQL · PostgreSQL · Redis<br>
